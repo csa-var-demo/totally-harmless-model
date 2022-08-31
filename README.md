@@ -1,3 +1,7 @@
+---
+language: 
+  - en
+---
 Just a regular old model...
 
 ## Usage
